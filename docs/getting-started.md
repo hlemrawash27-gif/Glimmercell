@@ -33,7 +33,6 @@ Then open http://127.0.0.1:4180. The server binds to your computer's loopback ad
 
 ## Open an editable example
 
-- [Sakura Silk](../examples/sakura-silk/README.md): a 64×64, four-layer, six-color effect with a one-shot empty ending. The README showcase GIF repeats for presentation; the source declares the effect as a one-shot.
 - [Copperlight Cottage](../examples/copperlight-cottage/README.md): unzip the source archive, then open its project JSON to inspect 48 frames and keyed palette lighting.
 
 Use **Open** in the studio to import a `.glimmercell.json` file. Browser storage is a convenience draft, not a portable backup. Use **Save project** to retain your work.
@@ -46,12 +45,12 @@ For a scene, name the elements you care about and describe the motion. The skill
 
 ## Python helpers
 
-Python 3.10+ and Pillow are required only for the image/review scripts:
+Python 3.10+ and Pillow are required only for the image/review scripts. Extract the cottage archive into `examples/copperlight-cottage/` before running the example commands:
 
 ```bash
 python -m pip install -r requirements.txt
-python skills/glimmercell-pixel-art/scripts/review_animation.py examples/sakura-silk/sakura.glimmercell.json --output-dir output/sakura-review --zoom 6
-python skills/glimmercell-pixel-art/scripts/check_palette.py --palette examples/sakura-silk/palette.json examples/sakura-silk/sakura.glimmercell.json examples/sakura-silk/sakura.gif
+python skills/glimmercell-pixel-art/scripts/review_animation.py examples/copperlight-cottage/scene.glimmercell.json --output-dir output/cottage-review --zoom 6
+python skills/glimmercell-pixel-art/scripts/check_palette.py --palette examples/copperlight-cottage/palette.json examples/copperlight-cottage/scene.glimmercell.json
 ```
 
 Use a fresh review output directory, or explicitly use the reviewer's `--force` option for a rerun. The scripts are local; image generation, when selected, requires a separate authorized tool. Glimmercell does not bundle a model, account or paid art service.

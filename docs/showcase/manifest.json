@@ -1,20 +1,11 @@
 {
-  "selection": "Four-piece launch selection curated at the author's request; other local trials and examples excluded.",
+  "selection": "Three environment samples; no slash-pack artwork included.",
   "items": [
     {
       "file": "copperlight-cottage.gif",
       "title": "Copperlight Cottage",
       "sha256": "06d05469fd738391ee0055b735feef16a36df1823178267290197c95cefa0320",
       "bytes": 2198466,
-      "status": "selected showcase sample",
-      "license": "MIT",
-      "creator": "hlemrawash"
-    },
-    {
-      "file": "sakura-silk.gif",
-      "title": "Sakura Silk",
-      "sha256": "19429f3a7ee1e76a1506bd129ec505e918a5f30706ea87ab733bb79d594aacd3",
-      "bytes": 27518,
       "status": "selected showcase sample",
       "license": "MIT",
       "creator": "hlemrawash"

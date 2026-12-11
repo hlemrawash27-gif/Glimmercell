@@ -16,20 +16,16 @@ The studio runs on your computer. No account or MCP server is required. Image ge
 
 ## Selected artwork
 
-Four selected results, from quiet environments to a timed combat effect. Click an image to view the GIF at its full display size.
+Three selected results, from quiet environments to a timed combat effect. Click an image to view the GIF at its full display size.
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><a href="docs/showcase/copperlight-cottage.gif"><img src="docs/showcase/copperlight-cottage.gif" width="100%" alt="Copper-roof cottage with animated lantern illumination, chimney smoke and fireflies"></a><br><strong>Copperlight Cottage</strong><br><sub>Layered environment · palette-bound animated light</sub></td>
-    <td width="50%" align="center"><a href="docs/showcase/sakura-silk.gif"><img src="docs/showcase/sakura-silk.gif" width="100%" alt="Pink sword-energy crescent breaking into drifting sakura petals"></a><br><strong>Sakura Silk</strong><br><sub>Six locked colors · four editable effect layers</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="docs/showcase/skyward-liner.gif"><img src="docs/showcase/skyward-liner.gif" width="100%" alt="Airliner flying through layered blue sky and clouds"></a><br><strong>Skyward Liner</strong><br><sub>Independent aircraft, sky and cloud artwork</sub></td>
-    <td align="center"><a href="docs/showcase/beach-waves.gif"><img src="docs/showcase/beach-waves.gif" width="100%" alt="Sunset beach with turquoise water and animated shoreline waves"></a><br><strong>Sunset Beach</strong><br><sub>Moving water over persistent shore scenery</sub></td>
-  </tr>
-</table>
+<p align="center"><a href="docs/showcase/copperlight-cottage.gif"><img src="docs/showcase/copperlight-cottage.gif" width="512" alt="Copper-roof cottage with lantern light, smoke and fireflies"></a><br><strong>Copperlight Cottage</strong><br><sub>Layered environment · palette-bound animated light</sub></p>
 
-By **hlemrawash**. These are selected examples, not artwork presets. The [showcase manifest](docs/showcase/manifest.json) records the selection. Open the [editable Sakura Silk example](examples/sakura-silk/README.md) to inspect a complete effect, or the [cottage source archive](examples/copperlight-cottage/README.md) for the lighting scene.
+<table width="100%"><tr>
+<td width="50%" align="center"><a href="docs/showcase/skyward-liner.gif"><img src="docs/showcase/skyward-liner.gif" width="100%" alt="Airliner flying through layered sky and clouds"></a><br><strong>Skyward Liner</strong></td>
+<td width="50%" align="center"><a href="docs/showcase/beach-waves.gif"><img src="docs/showcase/beach-waves.gif" width="100%" alt="Sunset beach with animated shoreline waves"></a><br><strong>Sunset Beach</strong></td>
+</tr></table>
+
+By **hlemrawash**. These are selected examples, not artwork presets. The [showcase manifest](docs/showcase/manifest.json) records the selection. Open the [cottage source archive](examples/copperlight-cottage/README.md) to inspect the lighting scene.
 
 ## Install
 

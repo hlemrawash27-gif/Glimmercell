@@ -1,15 +1,10 @@
 {
-  "selection": "Four-piece launch selection curated at the author's request; other local trials and examples excluded.",
+  "selection": "Three selected environment samples; Sakura was removed at the author's request for a separate slash pack.",
   "items": [
     {
       "source": "copperlight-cottage.gif",
       "destination": "copperlight-cottage.gif",
       "title": "Copperlight Cottage"
-    },
-    {
-      "source": "sakura-silk.gif",
-      "destination": "sakura-silk.gif",
-      "title": "Sakura Silk"
     },
     {
       "source": "skyward-liner.gif",

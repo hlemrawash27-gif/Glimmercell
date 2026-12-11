@@ -1,0 +1,42 @@
+{
+  "selection": "Four-piece launch selection curated at the author's request; other local trials and examples excluded.",
+  "items": [
+    {
+      "file": "copperlight-cottage.gif",
+      "title": "Copperlight Cottage",
+      "sha256": "06d05469fd738391ee0055b735feef16a36df1823178267290197c95cefa0320",
+      "bytes": 2198466,
+      "status": "selected showcase sample",
+      "license": "MIT",
+      "creator": "hlemrawash"
+    },
+    {
+      "file": "sakura-silk.gif",
+      "title": "Sakura Silk",
+      "sha256": "19429f3a7ee1e76a1506bd129ec505e918a5f30706ea87ab733bb79d594aacd3",
+      "bytes": 27518,
+      "status": "selected showcase sample",
+      "license": "MIT",
+      "creator": "hlemrawash"
+    },
+    {
+      "file": "skyward-liner.gif",
+      "title": "Skyward Liner",
+      "sha256": "5cc0bf1b8392cfe8848ba1c89b8711d3ac04131f2dc7e7b5190e59c7a9635e75",
+      "bytes": 710158,
+      "status": "selected showcase sample",
+      "license": "MIT",
+      "creator": "hlemrawash"
+    },
+    {
+      "file": "beach-waves.gif",
+      "title": "Sunset Beach",
+      "sha256": "685af1edf409404ca62394608f94907aaec38c423b5b1c971bfc6672fdb6ca24",
+      "bytes": 350915,
+      "status": "selected showcase sample",
+      "license": "MIT",
+      "creator": "hlemrawash"
+    }
+  ],
+  "newTrials": "Excluded until selected. File validity is separate from visual acceptance."
+}

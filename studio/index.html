@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glimmercell Studio</title>
+  <link rel="icon" href="/logo.png" type="image/png">
+  <link rel="stylesheet" href="/style.css?v=4">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="/logo.png" width="50" height="50" alt="Orange husky Glimmercell logo"><div><strong>Glimmercell</strong><span>PIXEL STUDIO <i>·</i> LOCAL WORKSPACE</span></div></div>
+    <div class="filebar">
+      <input id="project-name" aria-label="Project name" value="Untitled sprite">
+      <button id="new-project">New</button><button id="open-project">Open</button><button id="save-project" class="save-button">Save project</button>
+      <input id="file-input" type="file" accept=".json,application/json" hidden>
+    </div>
+  </header>
+  <main class="workspace">
+    <aside class="toolbox" id="toolbox">
+      <div class="toolbox-title"><div><small>WORKSPACE / 01</small><strong>Toolbox</strong></div><span>Draw and adjust</span></div>
+      <section class="tool-section">
+        <h2>Drawing</h2>
+        <div class="tool-grid"><button class="tool active" data-tool="pencil" title="Pencil (B)"><b>✎</b><span>Pencil</span></button><button class="tool" data-tool="eraser" title="Eraser (E)"><b>⌫</b><span>Eraser</span></button><button class="tool" data-tool="fill" title="Fill (G)"><b>▣</b><span>Fill</span></button><button class="tool" data-tool="pick" title="Pick color (I)"><b>◉</b><span>Pick</span></button><button class="tool" data-tool="line" title="Line (L)"><b>╱</b><span>Line</span></button><button class="tool" data-tool="rect" title="Rectangle (R)"><b>□</b><span>Rect</span></button></div>
+        <div class="button-row"><button id="undo">Undo</button><button id="redo">Redo</button></div>
+      </section>
+      <section class="tool-section">
+        <h2>Palette <span id="color-count"></span></h2>
+        <div id="palette" class="palette" aria-label="Color palette"></div>
+        <div class="color-edit"><input id="color-picker" type="color" aria-label="Selected color"><button id="add-color">Add color</button></div>
+        <button id="export-palette" class="palette-export">Save palette lock</button>
+      </section>
+      <section class="tool-section">
+        <h2>Layers <button id="add-layer" aria-label="Add layer">＋</button></h2>
+        <p class="side-note">Name parts for motion and recoloring.</p>
+        <div id="layers" class="stack"></div>
+        <div class="button-row layer-actions"><button id="layer-up">Up</button><button id="layer-down">Down</button><button id="delete-layer">Delete</button></div>
+        <div class="part-editor"><label for="part-color">Part ID</label><input id="part-color" type="color" aria-label="Selected part inspection color"><button id="isolate-layer" title="Show only the selected layer">Isolate</button></div>
+        <p class="side-note">Part ID colors mark layers in Parts view; sprite colors stay editable in the palette.</p>
+      </section>
+      <section class="tool-section light-tools">
+        <h2>Light</h2>
+        <p class="side-note">Drag the marker on the lit canvas. Light affects opaque pixels only.</p>
+        <label class="light-mode" for="light-color-mode">Color mapping
+          <select id="light-color-mode"><option value="locked">Approved palette ramps</option><option value="legacy">Legacy warm / cool</option></select>
+        </label>
+        <p id="light-palette-hint" class="side-note"></p>
+        <details id="ramp-controls" class="ramp-controls"><summary>Material ramps</summary>
+          <label for="light-ramps">Palette indices, dark to light; one material per line</label>
+          <textarea id="light-ramps" rows="4" spellcheck="false" placeholder="0, 1, 2, 3"></textarea>
+          <p class="side-note">Hover a swatch for its index. Unlisted colors stay unchanged.</p>
+          <button id="apply-ramps">Apply ramps</button>
+        </details>
+        <label class="light-mode" for="light-type">Shape
+          <select id="light-type">
+            <option value="radial">Radial glow</option>
+            <option value="cone">Cone / spotlight</option>
+            <option value="linear">Linear wash</option>
+            <option value="form">Form + rim</option>
+          </select>
+        </label>
+        <p id="light-mode-hint" class="side-note light-mode-hint"></p>
+        <label class="slider">Radius <output id="radius-value"></output><input id="radius" type="range" min="0.1" max="2" step="0.05"></label>
+        <label class="slider" id="angle-control">Direction <output id="angle-value"></output><input id="angle" type="range" min="0" max="359" step="1"></label>
+        <label class="slider" id="spread-control">Cone width <output id="spread-value"></output><input id="spread" type="range" min="10" max="170" step="1"></label>
+        <label class="slider" id="rim-control">Rim edge <output id="rim-value"></output><input id="rim" type="range" min="0" max="1" step="0.05"></label>
+        <label class="slider">Strength <output id="strength-value"></output><input id="strength" type="range" min="0" max="2" step="0.05"></label>
+        <label class="slider">Ambient <output id="ambient-value"></output><input id="ambient" type="range" min="0" max="1.5" step="0.05"></label>
+        <label class="toggle"><input id="dither" type="checkbox"> Soft pixel fade</label>
+        <div class="light-keybox"><label class="toggle"><input id="light-keyframed" type="checkbox"> Animate light with keyframes</label><span id="light-key-status">Static light</span><div class="button-row"><button id="set-light-key">Set key</button><button id="clear-light-key">Remove key</button></div></div>
+      </section>
+      <section class="tool-section export-tools">
+        <h2>Export</h2>
+        <label class="toggle"><input id="bake-light" type="checkbox"> Bake light into PNG</label>
+        <div class="export-actions"><button id="export-png">Frame PNG</button><button id="export-layer">Layer PNG</button><button id="export-sheet">Sheet + timing</button></div>
+      </section>
+    </aside>
+
+    <div class="workarea">
+      <div class="workbar"><div class="work-meta"><span class="section-eyebrow">CANVAS / 02</span><span id="canvas-size">16 × 16</span><span class="divider">/</span><span id="preview-status">Frame 1 of 1</span></div><div class="view-tools"><button id="grid-toggle" class="view-toggle active" aria-pressed="true">Grid</button><button id="parts-toggle" class="view-toggle" aria-pressed="false">Parts view</button><button id="toolbox-toggle" title="Show or hide toolbox">Hide toolbox</button><div class="zoom-tools"><button id="zoom-out" title="Zoom out">−</button><span id="zoom-label">Fit</span><button id="zoom-in" title="Zoom in">＋</button><button id="zoom-fit">Fit</button></div><button id="fullscreen-toggle" title="Toggle full screen">Full screen</button></div></div>
+      <div id="parts-legend" class="parts-legend" hidden></div>
+      <div class="canvas-grid">
+        <section class="canvas-panel source-panel"><div class="canvas-title"><div><small>01 / ARTWORK</small><h1>Source</h1><p id="source-hint">Draw the original pixels</p></div><span class="canvas-label">EDIT</span></div><div class="canvas-well checker"><canvas id="editor" aria-label="Source pixel art canvas"></canvas></div><div class="canvas-footer"><span>Palette colors stay unchanged</span><span id="tool-hint">Pencil · B</span></div></section>
+        <section class="canvas-panel lit-panel"><div class="canvas-title"><div><small>02 / LIGHT STUDY</small><h1>With light</h1><p>Move the light on the art</p></div><span class="canvas-label">LIVE</span></div><div class="canvas-well checker"><canvas id="lit-editor" aria-label="Lit pixel art canvas; drag light marker"></canvas></div><div class="canvas-footer"><span>Same frame, same scale</span><span id="light-footer">Drag marker to relight</span></div></section>
+      </div>
+      <section class="timeline"><div class="timeline-title"><div><small>03 / MOTION</small><h2>Animation</h2><span>Both canvases play together · diamonds mark light keys</span></div><div class="timeline-actions"><button id="play">▶ Play</button><button id="add-frame">Blank frame</button><button id="clone-frame">Duplicate</button><button id="delete-frame">Delete</button></div></div><div id="frames" class="frames"></div><div class="duration-row"><label for="duration">Frame duration <strong id="duration-label">120 ms</strong></label><input id="duration" type="range" min="20" max="1000" step="10" value="120"></div></section>
+      <div class="statusbar"><div id="status" role="status">Ready. Your work autosaves in this browser.</div><span>GLIMMERCELL · LOCAL FIRST</span></div>
+    </div>
+  </main>
+  <dialog id="new-project-dialog" aria-labelledby="new-project-title">
+    <form id="new-project-form">
+      <small>START WITH COLOR</small><h2 id="new-project-title">New pixel artwork</h2>
+      <label for="new-size">Native canvas</label><input id="new-size" value="16x16" required autocomplete="off">
+      <label for="new-palette">Starting palette</label><select id="new-palette"></select>
+      <div id="new-palette-preview" class="new-palette-preview" aria-label="Starting palette preview"></div>
+      <div id="custom-palette-field" hidden><label for="new-custom-palette">Your approved hex colors</label>
+        <textarea id="new-custom-palette" rows="3" spellcheck="false" placeholder="#142c4c, #1f78c8, #4de2ff, #e6ffff"></textarea>
+        <p>Custom colors keep their source shades until you assign material ramps under Light.</p></div>
+      <p>Choose a ramp or bring your own palette. These are colors, not artwork presets.</p>
+      <p id="new-project-error" role="alert"></p>
+      <div class="dialog-actions"><button id="cancel-new-project" type="button">Cancel</button><button class="save-button" type="submit">Create artwork</button></div>
+    </form>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+node_modules/
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+/output/
+/research/
+/skill-history/
+/maintenance/
+/showcase/
+.env
+.env.*
+.venv/
+venv/
+.pytest_cache/
+.codex/
+.agents/

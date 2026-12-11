@@ -1,0 +1,25 @@
+{
+  "selection": "Four-piece launch selection curated at the author's request; other local trials and examples excluded.",
+  "items": [
+    {
+      "source": "copperlight-cottage.gif",
+      "destination": "copperlight-cottage.gif",
+      "title": "Copperlight Cottage"
+    },
+    {
+      "source": "sakura-silk.gif",
+      "destination": "sakura-silk.gif",
+      "title": "Sakura Silk"
+    },
+    {
+      "source": "skyward-liner.gif",
+      "destination": "skyward-liner.gif",
+      "title": "Skyward Liner"
+    },
+    {
+      "source": "beach-waves.gif",
+      "destination": "beach-waves.gif",
+      "title": "Sunset Beach"
+    }
+  ]
+}

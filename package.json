@@ -1,0 +1,24 @@
+{
+  "name": "glimmercell-studio",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/project.test.mjs test/palette-lighting.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "A portable pixel-art skill and local studio for layered sprites, animation and palette-bound lighting.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hlemrawash27-gif/Glimmercell.git"
+  },
+  "homepage": "https://github.com/hlemrawash27-gif/Glimmercell#readme",
+  "bugs": {
+    "url": "https://github.com/hlemrawash27-gif/Glimmercell/issues"
+  },
+  "author": "hlemrawash"
+}

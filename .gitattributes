@@ -1,0 +1,16 @@
+* text=auto
+*.md text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.gif binary
+*.ttf binary
+*.zip binary
+# Preserve the bundled font author's notice verbatim.
+studio/fonts/ReadMe.txt -text -whitespace

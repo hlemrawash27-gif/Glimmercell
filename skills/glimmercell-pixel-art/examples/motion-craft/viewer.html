@@ -1,0 +1,66 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Glimmercell motion construction studies</title>
+<style>
+body{background:#faf1df;color:#142638;font:15px system-ui;max-width:1120px;margin:30px auto;padding:0 20px}
+button,select{border:1px solid #b88d65;border-radius:8px;padding:9px 14px;background:#fff4b8;color:#142638}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.cards{display:flex;gap:18px;flex-wrap:wrap}
+article{background:#fffaf0;border:1px solid #d4bc98;border-radius:12px;padding:18px;margin:24px 0}
+canvas{image-rendering:pixelated;background:#172638}small{display:block;max-width:300px;margin:10px 0}
+.native{vertical-align:bottom;margin-left:12px}.phase{min-height:40px;max-width:300px}.track{margin-top:10px;display:block}
+</style>
+<h1>Motion construction studies</h1>
+<p>Original layered sources: walk, run and a traveling cape wave. Native pixels, approved ramps and transparent exports. Instructional studies, not a finished game-character pack.</p>
+<header>
+  <button id="pause">Pause</button>
+  <label>Speed <select id="speed"><option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option></select></label>
+  <label>Stage <select id="background"><option value="#172638">Dark</option><option value="#fff4df">Light</option></select></label>
+</header>
+<div class="cards" id="cards"></div>
+<script>
+const studies = __STUDIES__;
+const loaded = studies.map(s => s.frames.map(url => { const image = new Image(); image.src = url; return image; }));
+let time = 0, last = performance.now(), running = true, active = [];
+for (const study of studies) {
+  const card = document.createElement('article');
+  card.innerHTML = `<h2>${study.id}</h2>
+    <canvas id="${study.id}" width="${study.size*8}" height="${study.size*8}"></canvas>
+    <canvas class="native" id="${study.id}-native" width="${study.size}" height="${study.size}"></canvas>
+    <p class="phase" id="${study.id}-phase"></p>
+    <small>${study.travel ? 'In-place above; virtual root travel below. The world lane resets after four complete cycles.' : 'Two pinned cells. Follow the wave away from the clasp.'}</small>`;
+  if (study.travel) card.innerHTML += `<canvas class="track" id="${study.id}-world" width="384" height="120"></canvas>`;
+  document.getElementById('cards').append(card);
+}
+document.getElementById('pause').onclick = () => {
+  running = !running;
+  document.getElementById('pause').textContent = running ? 'Pause' : 'Play';
+};
+function draw(now) {
+  if (running) time += (now-last)*Number(document.getElementById('speed').value);
+  last = now;
+  active = [];
+  for (let i=0; i<studies.length; i++) {
+    const study = studies[i], total = study.durations.reduce((a,b) => a+b);
+    let remaining = time%total, frame = 0;
+    while (remaining >= study.durations[frame] && frame < study.durations.length-1) remaining -= study.durations[frame++];
+    active.push(frame);
+    const image = loaded[i][frame], background = document.getElementById('background').value;
+    for (const id of [study.id, study.id+'-native']) {
+      const canvas = document.getElementById(id), ctx = canvas.getContext('2d');
+      canvas.style.background = background;
+      ctx.clearRect(0,0,canvas.width,canvas.height); ctx.imageSmoothingEnabled = false;
+      if (image.complete && image.naturalWidth) ctx.drawImage(image,0,0,canvas.width,canvas.height);
+    }
+    document.getElementById(study.id+'-phase').textContent = `Frame ${frame+1} · ${study.durations[frame]} ms · ${study.phases[frame] || 'wave phase '+(frame+1)}`;
+    if (study.travel) {
+      const canvas = document.getElementById(study.id+'-world'), ctx = canvas.getContext('2d');
+      ctx.clearRect(0,0,canvas.width,canvas.height); canvas.style.background = background; ctx.imageSmoothingEnabled = false;
+      ctx.fillStyle = '#718193'; ctx.fillRect(0,92,384,1);
+      const x = 4+(Math.floor(time/total)*study.travel+2*frame)%64;
+      if (image.complete && image.naturalWidth) ctx.drawImage(image,Math.round(x*4),0,study.size*4,study.size*4);
+    }
+  }
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>

@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>Effect lifetime study</title>
+<style>
+body{background:#faf1df;color:#142638;font:15px system-ui;max-width:900px;margin:35px auto;padding:0 20px}
+button,select{background:#fff4b8;color:#142638;border:1px solid #b88d65;border-radius:8px;padding:9px 14px}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0}
+.stage{padding:20px;background:#172638;border-radius:12px;display:flex;gap:24px;align-items:end;min-height:280px}
+canvas{image-rendering:pixelated}.controls{margin:20px 0}input{width:100%;accent-color:#b82916}p{max-width:750px}
+</style>
+<h1>Effect lifetime study</h1>
+<p>One original 64×64 instructional impact. Five layers have independent lifetimes: flash, shock, flame, smoke and debris. This is a timing/construction example, not a finished VFX pack.</p>
+<header><button id="replay">Replay once</button><button id="pause">Pause</button>
+<label>Speed <select id="speed"><option value="1">1×</option><option value="0.25">0.25×</option></select></label>
+<label>Stage <select id="background"><option value="#172638">Dark</option><option value="#fff4df">Light</option></select></label></header>
+<div class="stage" id="stage"><canvas id="zoom" width="256" height="256"></canvas><canvas id="native" width="64" height="64"></canvas></div>
+<div class="controls"><label for="frame">Frame <strong id="label"></strong></label><input id="frame" type="range" min="0" max="17" step="1" value="0"></div>
+<p id="phase"></p><p>Blank pre-contact and empty ending are intentional. Playback stops at the end; use Replay to start another shot. The editable project includes optional palette-bound light keys.</p>
+<script>
+const study=__STUDY__, images=study.frames.map(url=>{const image=new Image();image.src=url;return image;});
+const total=study.durations.reduce((a,b)=>a+b); let time=0,last=performance.now(),playing=true,active=0;
+const $=id=>document.getElementById(id);
+$('replay').onclick=()=>{time=0;playing=true;$('pause').textContent='Pause';};
+$('pause').onclick=()=>{playing=!playing;$('pause').textContent=playing?'Pause':'Play';};
+$('frame').oninput=()=>{active=Number($('frame').value);time=study.durations.slice(0,active).reduce((a,b)=>a+b);playing=false;$('pause').textContent='Play';};
+function draw(now){
+ if(playing)time=Math.min(total,time+(now-last)*Number($('speed').value));last=now;
+ if(time>=total){playing=false;$('pause').textContent='Finished';}
+ let remaining=time;active=0;while(active<study.durations.length-1&&remaining>=study.durations[active])remaining-=study.durations[active++];
+ for(const id of ['native','zoom']){const c=$(id),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.imageSmoothingEnabled=false;if(images[active].complete&&images[active].naturalWidth)ctx.drawImage(images[active],0,0,c.width,c.height);}
+ $('stage').style.background=$('background').value;$('frame').value=active;
+ $('label').textContent=`${active+1} / 18 · ${study.durations[active]} ms`;
+ const tracks=study.plan.tracks.filter(track=>track.activeFrames.includes(active+1)).map(track=>track.layer);
+ $('phase').textContent=tracks.length?'Active tracks: '+tracks.join(', '):(active===17?'Empty ending — finished.':'Pre-contact hold.');
+ requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>

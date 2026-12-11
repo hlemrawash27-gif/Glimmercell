@@ -1,0 +1,946 @@
+{
+  "format": "glimmercell/reference-library/v1",
+  "purpose": "Attributed CC0 educational references, not original Glimmercell showcase art or reusable presets.",
+  "sources": [
+    {
+      "id": "db32",
+      "title": "16x16 RPG Items (DB32)",
+      "creator": "ARoachIFoundOnMyPillow",
+      "url": "https://opengameart.org/content/16x16-rpg-items-db32",
+      "archive": "db32-items.zip",
+      "download": "https://opengameart.org/sites/default/files/db32_rpg_items_0.zip",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://opengameart.org/content/16x16-rpg-items-db32",
+      "verified": "2026-12-11",
+      "archiveSha256": "674d6217871e0953029e9267be2749df0377fd5245454ca7f24e4a3abcd2ee33"
+    },
+    {
+      "id": "fleurman",
+      "title": "Tiny Characters Set",
+      "creator": "Fleurman; based on GrafxKid RPG Character Sprites",
+      "url": "https://opengameart.org/content/tiny-characters-set",
+      "upstream": "https://opengameart.org/content/rpg-character-sprites",
+      "archive": "32_Characters.zip",
+      "download": "https://opengameart.org/sites/default/files/32_Characters.zip",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://opengameart.org/content/tiny-characters-set",
+      "verified": "2026-12-11",
+      "archiveSha256": "7f3a362f33bf50556cdb6475f15de2ff901ffdab06a0820b621b5cfaa7817ab7"
+    },
+    {
+      "id": "0x72",
+      "title": "16x16 DungeonTileset II v1.7",
+      "creator": "0x72 (Robert); palette work credited by the author to GrafxKid",
+      "url": "https://0x72.itch.io/dungeontileset-ii",
+      "archive": "0x72-dungeon-ii.zip",
+      "download": "Free no-payment download on the creator page; temporary download URLs are not retained",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://0x72.itch.io/dungeontileset-ii",
+      "verified": "2026-12-11",
+      "archiveSha256": "a5b23341ebc831d7798bfb9666d864a08c079bb7aed18e3cf023a27d517c1512"
+    }
+  ],
+  "studies": [
+    {
+      "id": "db32-sword",
+      "title": "Sword",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-sword/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "sword_steel.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "1941a1e912fd749aaf51000497c1ec97d704a4fbc8a294793143983a8ff77b30"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "Keep a continuous diagonal long axis and a guard wider than the blade."
+      ]
+    },
+    {
+      "id": "db32-axe",
+      "title": "Axe",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-axe/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "axe_iron.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "edd77429961ef452342f2f99115180ee18daba4aa3485f16e285e351b8bc8c6a"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "Separate the broad cutting head from the narrow shaft; leave the blade notch readable."
+      ]
+    },
+    {
+      "id": "db32-shield",
+      "title": "Shield",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-shield/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "shield_wood.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "654283e0586787427fdb4fdf5d38727c7b4a6ac9ba967e817e8fa08ed51446a8"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "A broad silhouette carries the material before the few metal accents."
+      ]
+    },
+    {
+      "id": "db32-potion",
+      "title": "Potion",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-potion/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "potion_teal.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "58494995aeb3cb762a6a3fa6ccc205dab9155cf260a1115bbdb93aafe1034541"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "Neck/stopper and bowl must read as separate masses; a compact glint describes glass."
+      ]
+    },
+    {
+      "id": "db32-book",
+      "title": "Book",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-book/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "item_book_purple.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "94ed5f5e230f3cb2ca2c932390e3249c562d38eee7c15bbcf4ec58bf6162a7d3"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "Use the page block and spine as different planes; one cover mark is enough."
+      ]
+    },
+    {
+      "id": "db32-gem",
+      "title": "Gem",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-gem/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "item_gem_emerald.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "ee533febb7dea4cd3e3eded310e8860106a9c48800c3c2bdfff4639939d29261"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "Unequal connected facets define depth; avoid concentric pillow bands."
+      ]
+    },
+    {
+      "id": "db32-key",
+      "title": "Key",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-key/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "key3.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "4633d17265d22adbc6d9a044b5a233d5b93bfef42d897c4eb287e36dd4d9edac"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The bow opening and a few teeth establish the object; preserve that negative space."
+      ]
+    },
+    {
+      "id": "db32-apple",
+      "title": "Apple",
+      "source": "db32",
+      "category": "item",
+      "view": "inventory orthographic",
+      "frames": [
+        {
+          "file": "db32-apple/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "food_apple.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "0766cdd200d2f5ffc44edf2c7ee80496ca78de3e5f428071f784b4ab0cc4e507"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The stem/notch identifies fruit before surface highlights; do not render it as a shaded disk."
+      ]
+    },
+    {
+      "id": "fleurman-a-front",
+      "title": "Tiny person A \u2014 front",
+      "source": "fleurman",
+      "category": "human",
+      "view": "front",
+      "frames": [
+        {
+          "file": "fleurman-a-front/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "70dd74cf425f7ec1d5aebaa9941d4159f9cbd36e90faee3b557b4b0f1c5bc93a"
+        },
+        {
+          "file": "fleurman-a-front/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            0,
+            17,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "9baff38e985f1e9cc1a5c1a7f77d6987f5f3bf966cd57b3706d273f64e01bbdc"
+        },
+        {
+          "file": "fleurman-a-front/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "70dd74cf425f7ec1d5aebaa9941d4159f9cbd36e90faee3b557b4b0f1c5bc93a"
+        },
+        {
+          "file": "fleurman-a-front/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            0,
+            34,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "46d7c88f799cfd1dd8a93de7e8d4fe75e015e5612dea7dbfc08ebca50e82b956"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "A single broad hair/head mass carries identity; the costume stays simple below it.",
+        "Compare neutral and opposing foot shapes; the neutral pose is intentionally reused.",
+        "The source row pitch is 17 pixels, with a separator row. It is not a contiguous 16-pixel grid.",
+        "This reference uses an exterior border. Transfer proportions and pose spacing; our default original art remains lineless."
+      ]
+    },
+    {
+      "id": "fleurman-a-side",
+      "title": "Tiny person A \u2014 side",
+      "source": "fleurman",
+      "category": "human",
+      "view": "side",
+      "frames": [
+        {
+          "file": "fleurman-a-side/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "b8e33cbd4ec0ad4d9b8751314c83807e26d7c546bcdf344a46c966a49b6be77d"
+        },
+        {
+          "file": "fleurman-a-side/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            16,
+            17,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "e2f7ab0308a3199ec456468cdc66712465d608d0062f51efb6280eeed911ee19"
+        },
+        {
+          "file": "fleurman-a-side/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "b8e33cbd4ec0ad4d9b8751314c83807e26d7c546bcdf344a46c966a49b6be77d"
+        },
+        {
+          "file": "fleurman-a-side/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Males/M_01.png",
+          "sourceRectXYWH": [
+            16,
+            34,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "a717472a6c26c63aa13855087700a6764a43e66012055e5b0fa1dd44774e7a2a"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "A single broad hair/head mass carries identity; the costume stays simple below it.",
+        "Compare neutral and opposing foot shapes; the neutral pose is intentionally reused.",
+        "The source row pitch is 17 pixels, with a separator row. It is not a contiguous 16-pixel grid.",
+        "This reference uses an exterior border. Transfer proportions and pose spacing; our default original art remains lineless."
+      ]
+    },
+    {
+      "id": "fleurman-b-front",
+      "title": "Tiny person B \u2014 front",
+      "source": "fleurman",
+      "category": "human",
+      "view": "front",
+      "frames": [
+        {
+          "file": "fleurman-b-front/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "cebe5170875d1df9a9ce27a9f01f27d65b37b42af89e0fa62c5a2dc3a23a352e"
+        },
+        {
+          "file": "fleurman-b-front/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            0,
+            17,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "3d24704ae08f5f2f519525ffda9e6b01845e06c9798295f723bf5b89c954bd3d"
+        },
+        {
+          "file": "fleurman-b-front/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "cebe5170875d1df9a9ce27a9f01f27d65b37b42af89e0fa62c5a2dc3a23a352e"
+        },
+        {
+          "file": "fleurman-b-front/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            0,
+            34,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "f114ca02cbfc5ca2a22acb685582a8d1c57df862b5393c093083ec14fe84d0e2"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "A single broad hair/head mass carries identity; the costume stays simple below it.",
+        "Compare neutral and opposing foot shapes; the neutral pose is intentionally reused.",
+        "The source row pitch is 17 pixels, with a separator row. It is not a contiguous 16-pixel grid.",
+        "This reference uses an exterior border. Transfer proportions and pose spacing; our default original art remains lineless."
+      ]
+    },
+    {
+      "id": "fleurman-b-side",
+      "title": "Tiny person B \u2014 side",
+      "source": "fleurman",
+      "category": "human",
+      "view": "side",
+      "frames": [
+        {
+          "file": "fleurman-b-side/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "5513f6097832254b9d6b58019bd49139684b507e3c299675797f966498084c9f"
+        },
+        {
+          "file": "fleurman-b-side/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            16,
+            17,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "c99848f955d682006a928633b9b51ed6e54521efdbc56b447fb46789920f37f6"
+        },
+        {
+          "file": "fleurman-b-side/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            16,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "5513f6097832254b9d6b58019bd49139684b507e3c299675797f966498084c9f"
+        },
+        {
+          "file": "fleurman-b-side/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "Females/F_01.png",
+          "sourceRectXYWH": [
+            16,
+            34,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "ef17a46a9b3e97ed671af1fb6366953db330fae8587965e96e475d1ce8a55eb7"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "A single broad hair/head mass carries identity; the costume stays simple below it.",
+        "Compare neutral and opposing foot shapes; the neutral pose is intentionally reused.",
+        "The source row pitch is 17 pixels, with a separator row. It is not a contiguous 16-pixel grid.",
+        "This reference uses an exterior border. Transfer proportions and pose spacing; our default original art remains lineless."
+      ]
+    },
+    {
+      "id": "0x72-goblin-idle",
+      "title": "Goblin \u2014 idle",
+      "source": "0x72",
+      "category": "creature",
+      "view": "front / three-quarter",
+      "frames": [
+        {
+          "file": "0x72-goblin-idle/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_idle_anim_f0.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "9b44c969be648c27170da42212fd46a71fd9009da77be9f498277021ea4aba49"
+        },
+        {
+          "file": "0x72-goblin-idle/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_idle_anim_f1.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "28fb455f3f29614e05fe8b6b9c85b84ed002f9698cd8826a0d947bcfa115b3cc"
+        },
+        {
+          "file": "0x72-goblin-idle/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_idle_anim_f2.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "766f001dda79537901d9faad6fb28754e088b43fca2bbc02e10bdbb1ed53e54f"
+        },
+        {
+          "file": "0x72-goblin-idle/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_idle_anim_f3.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "28fb455f3f29614e05fe8b6b9c85b84ed002f9698cd8826a0d947bcfa115b3cc"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The face/hood or horns are the dominant recognition mass; the tiny limbs support that shape.",
+        "Track exposed feet and changes within the same body mass rather than adding realistic anatomy.",
+        "These specific creature files are 16\u00d716. The same pack\u2019s human knight/elf files are 16\u00d728; do not call those 16\u00d716."
+      ]
+    },
+    {
+      "id": "0x72-goblin-run",
+      "title": "Goblin \u2014 run",
+      "source": "0x72",
+      "category": "creature",
+      "view": "front / three-quarter",
+      "frames": [
+        {
+          "file": "0x72-goblin-run/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f0.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "3edd1cb2cfd8e6adaa45a274099e432bbe1dc0401d7aab34e07400763dd6b209"
+        },
+        {
+          "file": "0x72-goblin-run/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f1.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "3cf4992c082515b5bf8817f50b5a521244b16a66714b4ff5782aae23ffdd0a5f"
+        },
+        {
+          "file": "0x72-goblin-run/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f2.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "4e2acccb8631dbe1981f25c9ee9dffb3e3d7876bf854b48c6afe5adc8fb5d311"
+        },
+        {
+          "file": "0x72-goblin-run/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f3.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "5d6ff1747f9ac622bef92b928f71a2959273f11c0f876c108e82fc32cefd5c44"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The face/hood or horns are the dominant recognition mass; the tiny limbs support that shape.",
+        "Track exposed feet and changes within the same body mass rather than adding realistic anatomy.",
+        "These specific creature files are 16\u00d716. The same pack\u2019s human knight/elf files are 16\u00d728; do not call those 16\u00d716."
+      ]
+    },
+    {
+      "id": "0x72-imp-idle",
+      "title": "Imp \u2014 idle",
+      "source": "0x72",
+      "category": "creature",
+      "view": "front / three-quarter",
+      "frames": [
+        {
+          "file": "0x72-imp-idle/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_idle_anim_f0.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "8a2cfadfce53e3b5b03e465006b188870cbe22afb6214ee92c71f322b806f3c2"
+        },
+        {
+          "file": "0x72-imp-idle/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_idle_anim_f1.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "fa37c728e8183f8d95386c9ef95ff19de7fa58c73e086d6278a779feaefba8fc"
+        },
+        {
+          "file": "0x72-imp-idle/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_idle_anim_f2.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "b9a996cf637bf8d40a1285c98e59c0290a5976181854674a346a7fe6798a62d3"
+        },
+        {
+          "file": "0x72-imp-idle/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_idle_anim_f3.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "fa37c728e8183f8d95386c9ef95ff19de7fa58c73e086d6278a779feaefba8fc"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The face/hood or horns are the dominant recognition mass; the tiny limbs support that shape.",
+        "Track exposed feet and changes within the same body mass rather than adding realistic anatomy.",
+        "These specific creature files are 16\u00d716. The same pack\u2019s human knight/elf files are 16\u00d728; do not call those 16\u00d716."
+      ]
+    },
+    {
+      "id": "0x72-imp-run",
+      "title": "Imp \u2014 run",
+      "source": "0x72",
+      "category": "creature",
+      "view": "front / three-quarter",
+      "frames": [
+        {
+          "file": "0x72-imp-run/00.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_run_anim_f0.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "299dbc5d892dc4dc3aee3363fd965743aad7858f3cf095ca6fccceff9c0ca26b"
+        },
+        {
+          "file": "0x72-imp-run/01.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_run_anim_f1.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "2e2fe54ce239801ecc13f13835e846a63f3cfd4ef59f8df39c7116f96e47dabf"
+        },
+        {
+          "file": "0x72-imp-run/02.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_run_anim_f2.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "3b6ff27c2e08f6eeba1b8c08bfa6a6fd4e5c0a2f56221417f9d09999ae09c974"
+        },
+        {
+          "file": "0x72-imp-run/03.png",
+          "size": [
+            16,
+            16
+          ],
+          "sourceMember": "0x72_DungeonTilesetII_v1.7/frames/imp_run_anim_f3.png",
+          "sourceRectXYWH": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "modification": "none",
+          "sha256": "73a5c637eec22f2e75f533babcff29fee2f8f19c1803e6068a6ea8c573d79d42"
+        }
+      ],
+      "sourceDurationsMs": null,
+      "studyPreviewDurationMs": 140,
+      "timingNote": "Preview exposure is an instructional choice; source PNGs provide no timing metadata.",
+      "lessons": [
+        "The face/hood or horns are the dominant recognition mass; the tiny limbs support that shape.",
+        "Track exposed feet and changes within the same body mass rather than adding realistic anatomy.",
+        "These specific creature files are 16\u00d716. The same pack\u2019s human knight/elf files are 16\u00d728; do not call those 16\u00d716."
+      ]
+    }
+  ],
+  "scope": "Selected native 16\u00d716 crops only; original archives and source-page HTML remain outside the skill."
+}

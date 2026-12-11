@@ -18,14 +18,14 @@ The studio runs on your computer. No account or MCP server is required. Image ge
 
 Four selected results, from quiet environments to a timed combat effect. Click an image to view the GIF at its full display size.
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" align="center"><a href="docs/showcase/copperlight-cottage.gif"><img src="docs/showcase/copperlight-cottage.gif" width="400" alt="Copper-roof cottage with animated lantern illumination, chimney smoke and fireflies"></a><br><strong>Copperlight Cottage</strong><br><sub>Layered environment · palette-bound animated light</sub></td>
-    <td width="50%" align="center"><a href="docs/showcase/sakura-silk.gif"><img src="docs/showcase/sakura-silk.gif" width="384" alt="Pink sword-energy crescent breaking into drifting sakura petals"></a><br><strong>Sakura Silk</strong><br><sub>Six locked colors · four editable effect layers</sub></td>
+    <td width="50%" align="center"><a href="docs/showcase/copperlight-cottage.gif"><img src="docs/showcase/copperlight-cottage.gif" width="100%" alt="Copper-roof cottage with animated lantern illumination, chimney smoke and fireflies"></a><br><strong>Copperlight Cottage</strong><br><sub>Layered environment · palette-bound animated light</sub></td>
+    <td width="50%" align="center"><a href="docs/showcase/sakura-silk.gif"><img src="docs/showcase/sakura-silk.gif" width="100%" alt="Pink sword-energy crescent breaking into drifting sakura petals"></a><br><strong>Sakura Silk</strong><br><sub>Six locked colors · four editable effect layers</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="docs/showcase/skyward-liner.gif"><img src="docs/showcase/skyward-liner.gif" width="440" alt="Airliner flying through layered blue sky and clouds"></a><br><strong>Skyward Liner</strong><br><sub>Independent aircraft, sky and cloud artwork</sub></td>
-    <td align="center"><a href="docs/showcase/beach-waves.gif"><img src="docs/showcase/beach-waves.gif" width="440" alt="Sunset beach with turquoise water and animated shoreline waves"></a><br><strong>Sunset Beach</strong><br><sub>Moving water over persistent shore scenery</sub></td>
+    <td align="center"><a href="docs/showcase/skyward-liner.gif"><img src="docs/showcase/skyward-liner.gif" width="100%" alt="Airliner flying through layered blue sky and clouds"></a><br><strong>Skyward Liner</strong><br><sub>Independent aircraft, sky and cloud artwork</sub></td>
+    <td align="center"><a href="docs/showcase/beach-waves.gif"><img src="docs/showcase/beach-waves.gif" width="100%" alt="Sunset beach with turquoise water and animated shoreline waves"></a><br><strong>Sunset Beach</strong><br><sub>Moving water over persistent shore scenery</sub></td>
   </tr>
 </table>
 
